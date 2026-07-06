@@ -1,0 +1,21 @@
+# Sample sheet for methylkit_dmr.R and dss_dmr.R
+#
+# Required columns: sample_id, cov_file
+# For a simple two-group test: add a 'treatment' column (0 = control, 1 = treated).
+# For multifactor designs: add one column per factor (e.g. oa, temperature, sex,
+#   batch) and reference them in the DSS --formula, or pass them to
+#   methylkit_dmr.R --covariates for adjustment.
+#
+# Columns below show a 2x2 design (ocean acidification x temperature) plus a
+# 'treatment' column so the same sheet works for both two-group and multifactor.
+sample_id,cov_file,treatment,oa,temperature,sex
+C_amb_1,C_amb_1.CpG_report.merged_CpG_evidence.cov,0,ambient,ambient,F
+C_amb_2,C_amb_2.CpG_report.merged_CpG_evidence.cov,0,ambient,ambient,M
+C_amb_3,C_amb_3.CpG_report.merged_CpG_evidence.cov,0,ambient,ambient,F
+OA_amb_1,OA_amb_1.CpG_report.merged_CpG_evidence.cov,1,high,ambient,M
+OA_amb_2,OA_amb_2.CpG_report.merged_CpG_evidence.cov,1,high,ambient,F
+OA_amb_3,OA_amb_3.CpG_report.merged_CpG_evidence.cov,1,high,ambient,M
+C_heat_1,C_heat_1.CpG_report.merged_CpG_evidence.cov,0,ambient,heat,F
+C_heat_2,C_heat_2.CpG_report.merged_CpG_evidence.cov,0,ambient,heat,M
+OA_heat_1,OA_heat_1.CpG_report.merged_CpG_evidence.cov,1,high,heat,M
+OA_heat_2,OA_heat_2.CpG_report.merged_CpG_evidence.cov,1,high,heat,F
